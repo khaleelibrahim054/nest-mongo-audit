@@ -1,0 +1,32 @@
+{
+  "name": "@khaleelibrahim054/nest-mongo-audit",
+  "version": "0.1.0",
+  "description": "Audit log plugin for NestJS + Mongoose (create/update/delete)",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist", "README.md", "LICENSE"],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepare": "npm run build",
+    "clean": "rm -rf dist",
+    "lint": "eslint . --ext .ts",
+    "docs": "typedoc --out docs src",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": ["nestjs","mongoose","audit","audit-log","mongodb"],
+  "author": "Ibrahim khaleel <khaleelibrahim0054@gmail.com>",
+  "license": "MIT",
+  "peerDependencies": {
+    "mongoose": "^6 || ^7"
+  },
+  "devDependencies": {
+    "typescript": "^4.9.5",
+    "@types/node": "^20.0.0",
+    "eslint": "^8.0.0",
+    "typedoc": "^0.24.0"
+  },
+  "dependencies": {
+    "@nestjs/common": "^10.0.0",
+    "@nestjs/core": "^10.0.0"
+  }
+}
